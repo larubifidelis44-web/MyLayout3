@@ -1,0 +1,42 @@
+body{
+    background-color:rgb(224, 255, 255);
+}
+
+.container{
+    margin-top: 10px;
+}
+
+.head{
+    background-color: rgb(4, 255, 171);
+    height: 50px;
+    padding-top: 10px;
+}
+
+.side{
+    background-color: darkolivegreen;
+    height: 400px;
+    padding-top: 180px;
+}
+
+.article{
+    background-color: darkorange;
+    height: 200px;
+    padding-top: 170px;
+}
+
+.image1{
+    background-color: lightsalmon;
+    height: 180px;
+    margin: 10px;
+    /* justify-self: center; */
+    padding-top: 80px;
+}
+.la{
+    background-color:darkorange;
+}
+
+.footer{
+    background-color: rgb(0, 217, 255);
+    height: 50px;
+    padding-top: 10px;
+}
